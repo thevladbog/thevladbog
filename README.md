@@ -17,26 +17,26 @@ Two manufacturers use Markiro to scan items into cases, group cases onto pallets
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
       <a href="https://demo.us.markiro.app/"><img src="./assets/profile/markiro-trace.png" width="100%" alt="US demo showing two incoming lots of apples traced to a shipment of 100 cases" /></a>
       <br /><strong><a href="https://demo.us.markiro.app/">Trace a shipment ↗</a></strong><br />
       <sub>US demo · Sample records · No sign-up</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="./assets/profile/station.webp"><img src="./assets/profile/station.webp" width="100%" alt="Markiro packing station showing accepted scans and the open case with demo data" /></a>
-      <br /><strong><a href="https://github.com/thevladbog/markiro">Packing station ↗</a></strong><br />
-      <sub>Line station · Offline scanning and printing</sub>
+    <td width="52%" valign="top">
+      <a href="./assets/profile/station.webp"><img src="./assets/profile/station.webp" width="100%" alt="Markiro Standalone demo on a cider line. The operator has scanned 8 of 16 bottles into the open case." /></a>
+      <br /><strong><a href="./assets/profile/station.webp">Packing station ↗</a></strong><br />
+      <sub>Markiro Standalone · 8 of 16 bottles packed</sub>
     </td>
   </tr>
 </table>
 
 ### How full is this case?
 
-For a case of 120 items, the workstation groups scans in pairs across 60 cells. On a handheld, the grid gets too dense to read at a glance. I use a large counter instead.
+On the workstation, each scan raises the fill level and updates the number of bottles left to pack. On Android, I highlight the next empty slot in a grid. For cases that hold more than 60 items, I switch to a large counter.
 
-<img width="100%" alt="Illustration of the same scans on two screens. The workstation fills a grid while the handheld counts up to 37 of 120." src="./assets/profile/case-counter.svg" />
+<img width="100%" alt="The workstation shows a half-full case with 8 bottles left to pack. The Android handheld shows 8 filled squares and outlines the ninth." src="./assets/profile/case-counter.svg" />
 
-<p align="center"><a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/station/src/ui/work/BoxFillInstrument.tsx#L46-L62">React UI</a> &nbsp;·&nbsp; <a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/handheld/app/src/main/kotlin/app/markiro/handheld/feature/work/BoxFill.kt#L38-L64">Android UI</a> &nbsp;·&nbsp; <a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/handheld/app/src/test/kotlin/app/markiro/handheld/feature/work/BoxFillTest.kt#L9-L39">Kotlin tests</a></p>
+<p align="center"><a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/standalone/src/floor/work/WorkInstruments.tsx#L219-L269">React UI</a> &nbsp;·&nbsp; <a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/standalone/src/floor/work/CartonFill.tsx#L3-L36">Carton SVG</a> &nbsp;·&nbsp; <a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/handheld/app/src/main/kotlin/app/markiro/handheld/feature/work/BoxFill.kt#L38-L84">Android UI</a> &nbsp;·&nbsp; <a href="https://github.com/thevladbog/markiro/blob/dd63cce3a6c6eda630f678886d2f3c9eec7d0fc6/apps/handheld/app/src/test/kotlin/app/markiro/handheld/feature/work/BoxFillTest.kt#L9-L39">Kotlin tests</a></p>
 
 ## At Yandex
 
